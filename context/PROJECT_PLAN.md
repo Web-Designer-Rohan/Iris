@@ -12,4 +12,4 @@ Goal: recover, build, validate, package and publish the official Iris 4.3.8 code
 | Smoke test | Disposable Purpur 26.3 server starts, loads Iris, stops cleanly | Done |
 | Artifact | JAR verified, SHA-256 generated, copied to `artifacts/` | Done |
 | Documentation | `context/` and `reports/` files written and committed | Done |
-| Publication | Branch pushed to personal fork; recovery release with JAR and checksum created | Pending at time of writing; verified in final report |
+| Publication | Branch pushed to personal fork; recovery release with JAR and checksum created | Done: `https://github.com/Web-Designer-Rohan/Iris/releases/tag/recovery-4.3.8-hotfix-26.3` |
