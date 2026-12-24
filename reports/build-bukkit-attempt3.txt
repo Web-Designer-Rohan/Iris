@@ -1,0 +1,165 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.5.1-bin/iq79hdu3mqx29lgffhp8bfmx/gradle-9.5.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+VolmLib: /root/ChadStack/VolmLib-4.3.8 @ c870eef
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:compileTestJava UP-TO-DATE
+> Task :buildSrc:compileTestGroovy NO-SOURCE
+> Task :buildSrc:processTestResources NO-SOURCE
+> Task :buildSrc:testClasses UP-TO-DATE
+> Task :buildSrc:test UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:packedRuntimeTemplate UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:pluginDescriptors UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:processResources UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:classes UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:jar UP-TO-DATE
+> Task :processResources NO-SOURCE
+> Task :generateVolmLibStamp UP-TO-DATE
+> Task :core:agent:processResources NO-SOURCE
+> Task :adapters:bukkit:plugin:processResources UP-TO-DATE
+> Task :probe:processResources UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:processResources NO-SOURCE
+> Task :spi:processResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:processResources NO-SOURCE
+> Task :adapters:bukkit:plugin:processTestResources NO-SOURCE
+> Task :VolmLib-4.3.8:native-terrain-api:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:shared:processResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_2_R1:processTestResources NO-SOURCE
+> Task :VolmLib-4.3.8:shared:processNativeNoiseResources NO-SOURCE
+> Task :spi:processTestResources NO-SOURCE
+> Task :VolmLib-4.3.8:shared:packageNativeNoise UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:processOfflineResources NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:processTestResources NO-SOURCE
+> Task :verifyLoggingPolicy UP-TO-DATE
+> Task :VolmLib-4.3.8:native-minecraft26_2-sources:nativeSources UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_3_R1:paperweightUserdevSetup UP-TO-DATE
+> Task :VolmLib-4.3.8:native-api:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_2_R1:paperweightUserdevSetup UP-TO-DATE
+> Task :VolmLib-4.3.8:native-common:paperweightUserdevSetup UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:unpackHeadlessNativeSources UP-TO-DATE
+> Task :VolmLib-4.3.8:native-common:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:native:v26_3_R1:processResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup UP-TO-DATE
+> Task :core:generateTemplates UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_2_R1:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:native-api:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:native-api:classes UP-TO-DATE
+> Task :VolmLib-4.3.8:native-api:jar UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup UP-TO-DATE
+> Task :verifyNativeBoundary UP-TO-DATE
+> Task :core:slimJar UP-TO-DATE
+> Task :adapters:compileJava NO-SOURCE
+> Task :adapters:bukkit:compileJava NO-SOURCE
+> Task :core:agent:compileJava UP-TO-DATE
+> Task :core:agent:classes UP-TO-DATE
+> Task :adapters:bukkit:nms:compileJava NO-SOURCE
+> Task :compileJava NO-SOURCE
+> Task :core:agent:jar UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :core:generateLanguageGuides UP-TO-DATE
+> Task :core:generateLanguageSourceManifest UP-TO-DATE
+> Task :compileTestJava NO-SOURCE
+> Task :VolmLib-4.3.8:shared:compileJava UP-TO-DATE
+> Task :testClasses UP-TO-DATE
+> Task :spi:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:shared:classes UP-TO-DATE
+> Task :spi:classes UP-TO-DATE
+> Task :spi:jar UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :VolmLib-4.3.8:shared:compileNativeNoiseJava UP-TO-DATE
+> Task :VolmLib-4.3.8:native-terrain-api:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:shared:nativeNoiseClasses UP-TO-DATE
+> Task :VolmLib-4.3.8:native-terrain-api:classes UP-TO-DATE
+> Task :spi:compileTestJava UP-TO-DATE
+> Task :spi:testClasses UP-TO-DATE
+> Task :VolmLib-4.3.8:native-terrain-api:jar UP-TO-DATE
+> Task :VolmLib-4.3.8:shared:jar UP-TO-DATE
+> Task :spi:test UP-TO-DATE
+> Task :spi:check UP-TO-DATE
+> Task :VolmLib-4.3.8:native-common:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:native-common:classes UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_2_R1:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_2_R1:classes UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_2_R1:jar UP-TO-DATE
+> Task :VolmLib-4.3.8:native-common:jar UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_3_R1:compileJava UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_3_R1:classes UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_3_R1:jar UP-TO-DATE
+> Task :generateNativeRuntime UP-TO-DATE
+
+> Task :core:bukkitPurityRatchet
+Bukkit purity ratchet: 217 coupled files (at allowlist ceiling)
+
+> Task :core:compileJava UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:compileJava NO-SOURCE
+> Task :adapters:bukkit:nms:v26_2_R1:classes UP-TO-DATE
+> Task :core:generateGenerationBuildRevision UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:compileJava NO-SOURCE
+> Task :adapters:bukkit:plugin:compileJava UP-TO-DATE
+> Task :adapters:bukkit:plugin:classes UP-TO-DATE
+> Task :core:processResources UP-TO-DATE
+> Task :core:classes UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:classes UP-TO-DATE
+> Task :probe:compileJava UP-TO-DATE
+> Task :probe:classes UP-TO-DATE
+> Task :probe:jar UP-TO-DATE
+> Task :verifyNativeClassBoundary UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:compileOfflineJava UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:offlineClasses UP-TO-DATE
+> Task :core:verifyGenerationBuildRevision
+> Task :adapters:bukkit:plugin:jar UP-TO-DATE
+> Task :core:shadowJar UP-TO-DATE
+> Task :core:jar UP-TO-DATE
+> Task :generateNoiseNatives UP-TO-DATE
+> Task :core:compileTestFixturesJava UP-TO-DATE
+> Task :core:processTestFixturesResources NO-SOURCE
+> Task :core:testFixturesClasses UP-TO-DATE
+> Task :core:testFixturesJar UP-TO-DATE
+> Task :jar UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:compileTestJava UP-TO-DATE
+> Task :core:compileExternalProviderTestJava UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:testClasses UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:compileTestJava UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:testClasses UP-TO-DATE
+> Task :adapters:bukkit:plugin:compileTestJava UP-TO-DATE
+> Task :adapters:bukkit:plugin:testClasses UP-TO-DATE
+> Task :adapters:bukkit:plugin:test UP-TO-DATE
+> Task :core:compileTestJava UP-TO-DATE
+> Task :adapters:bukkit:plugin:check UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:test UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:test UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:check UP-TO-DATE
+> Task :core:processExternalProviderTestResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:check UP-TO-DATE
+> Task :core:externalProviderTestClasses UP-TO-DATE
+> Task :core:processTestResources UP-TO-DATE
+> Task :core:testClasses UP-TO-DATE
+> Task :core:externalProviderTest UP-TO-DATE
+
+> Task :core:minecraftPurityRatchet
+Minecraft purity ratchet: 0 coupled files (at allowlist ceiling)
+
+> Task :core:check
+
+> Task :verifyDistributionPackaging
+Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar: Jar exceeds 7500000 byte budget: 9354051 (Spigot cap); the budget applies to the selected distribution
+
+> Task :verifyBukkitArtifact
+Verified Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar packaging and class reference graph
+
+> Task :packedJar UP-TO-DATE
+> Task :verifyPluginJars
+> Task :check
+> Task :buildBukkit
+
+BUILD SUCCESSFUL in 3s
+77 actionable tasks: 5 executed, 72 up-to-date
+EXIT=0

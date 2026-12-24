@@ -1,0 +1,492 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.5.1-bin/iq79hdu3mqx29lgffhp8bfmx/gradle-9.5.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+VolmLib: published master-SNAPSHOT
+> Task :buildSrc:compileJava
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes
+
+> Task :buildSrc:compileTestJava
+Note: /root/ChadStack/Iris-4.3.8/buildSrc/src/test/java/IrisModdedBuildTest.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :buildSrc:compileTestGroovy NO-SOURCE
+> Task :buildSrc:processTestResources NO-SOURCE
+> Task :buildSrc:testClasses
+> Task :buildSrc:test
+> Task :buildSrc:jar
+> Task :core:agent:processResources NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :spi:processResources NO-SOURCE
+> Task :spi:processTestResources NO-SOURCE
+> Task :probe:processResources
+> Task :adapters:bukkit:plugin:processResources
+> Task :adapters:bukkit:plugin:processTestResources NO-SOURCE
+> Task :core:generateTemplates
+> Task :generateNativeRuntime
+> Task :verifyNativeBoundary
+> Task :compileJava NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :adapters:bukkit:compileJava NO-SOURCE
+> Task :adapters:compileJava NO-SOURCE
+> Task :generateVolmLibStamp
+> Task :compileTestJava NO-SOURCE
+> Task :adapters:bukkit:nms:compileJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :verifyLoggingPolicy
+> Task :core:agent:compileJava
+> Task :core:agent:classes
+> Task :core:agent:jar
+
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup
+Executing vanillaServerJarDownload...
+Finished vanillaServerJarDownload in 990ms
+
+> Task :spi:compileJava
+> Task :spi:classes
+> Task :spi:jar
+
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup
+Executing vanillaServerJarDownload...
+Finished vanillaServerJarDownload in 1.038s
+Executing extractFromBundler...
+
+> Task :spi:compileTestJava
+> Task :spi:testClasses
+
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup
+Executing extractFromBundler...
+Finished extractFromBundler in 457ms
+Executing runCodebook...
+
+> Task :spi:test
+> Task :spi:check
+
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup
+Finished extractFromBundler in 392ms
+Executing runCodebook...
+
+> Task :core:slimJar
+
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup
+Finished runCodebook in 19.181s
+Executing setupMacheSources...
+
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup
+Finished runCodebook in 21.177s
+Executing setupMacheSources...
+
+> Task :core:compileJava
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+                    "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                 ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+                    "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                          ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+        increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                    ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+        increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                             ^
+
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup
+Finished setupMacheSources in 1m 58s
+Executing applyPaperclipPatch...
+
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup
+Finished setupMacheSources in 1m 58s
+Executing applyPaperclipPatch...
+Finished applyPaperclipPatch in 2.199s
+Executing applyDevBundlePatches...
+
+> Task :core:compileJava FAILED
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/generation/block/LegacyTileData.java:312: warning: [removal] values() in PatternType has been deprecated and marked for removal
+            PatternType[] legacyPatternTypes = PatternType.values();
+                                                          ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:23: error: ImportedFeaturePolicy is not abstract and does not override abstract method placement(int,int) in NativeImportedFeaturePolicy
+public class ImportedFeaturePolicy implements NativeImportedFeaturePolicy<IrisDimension> {
+       ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:24: error: constructor Placement in record Placement cannot be applied to given types;
+    private static final Placement UNGUARDED = new Placement(false, false, null, null, null, null);
+                                               ^
+  required: boolean,boolean,IntBinaryOperator,IntBinaryOperator,NativeBlockPositionPredicate,NativeBlockPositionPredicate,IntPredicate
+  found:    boolean,boolean,<null>,<null>,<null>,<null>
+  reason: actual and formal argument lists differ in length
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:107: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:118: error: constructor Placement in record Placement cannot be applied to given types;
+        return new Placement(!staticObjects.isEmpty() || stack != null, stack != null,
+               ^
+  required: boolean,boolean,IntBinaryOperator,IntBinaryOperator,NativeBlockPositionPredicate,NativeBlockPositionPredicate,IntPredicate
+  found:    boolean,boolean,(x,z)->Eng[...]Y + 1,(x,z)->Eng[...]Y + 1,NativeBlockPositionPredicate,(x,y,z)->s[...]ing()
+  reason: actual and formal argument lists differ in length
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:629: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(name), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:654: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(availableRule), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:682: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(name), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:707: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(availableRule), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/platform/bukkit/nms/v1X/NMSBinding1X.java:61: error: NMSBinding1X is not abstract and does not override abstract method getTagKeys(String) in NativeRegistryAccess
+public class NMSBinding1X implements INMSBinding {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+5 errors
+9 warnings
+
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup
+Finished applyPaperclipPatch in 2.651s
+Executing applyDevBundlePatches...
+Finished applyDevBundlePatches in 5.754s
+Completed setup in 2m 28s
+Copied artifacts to project cache in 12ms
+
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup
+Finished applyDevBundlePatches in 5.123s
+Completed setup in 2m 28s
+Copied artifacts to project cache in 12ms
+
+[Incubating] Problems report is available at: file:///root/ChadStack/Iris-4.3.8/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':core:compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:24: error: constructor Placement in record Placement cannot be applied to given types;
+      private static final Placement UNGUARDED = new Placement(false, false, null, null, null, null);
+                                                 ^
+    required: boolean,boolean,IntBinaryOperator,IntBinaryOperator,NativeBlockPositionPredicate,NativeBlockPositionPredicate,IntPredicate
+    found:    boolean,boolean,<null>,<null>,<null>,<null>
+    reason: actual and formal argument lists differ in length
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:118: error: constructor Placement in record Placement cannot be applied to given types;
+          return new Placement(!staticObjects.isEmpty() || stack != null, stack != null,
+                 ^
+    required: boolean,boolean,IntBinaryOperator,IntBinaryOperator,NativeBlockPositionPredicate,NativeBlockPositionPredicate,IntPredicate
+    found:    boolean,boolean,(x,z)->Eng[...]Y + 1,(x,z)->Eng[...]Y + 1,NativeBlockPositionPredicate,(x,y,z)->s[...]ing()
+    reason: actual and formal argument lists differ in length
+  Note: Recompile with -Xlint:deprecation for details.
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:23: error: ImportedFeaturePolicy is not abstract and does not override abstract method placement(int,int) in NativeImportedFeaturePolicy
+  public class ImportedFeaturePolicy implements NativeImportedFeaturePolicy<IrisDimension> {
+         ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/platform/bukkit/nms/v1X/NMSBinding1X.java:61: error: NMSBinding1X is not abstract and does not override abstract method getTagKeys(String) in NativeRegistryAccess
+  public class NMSBinding1X implements INMSBinding {
+         ^
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:107: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+                      "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                   ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+                      "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                            ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+          increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                      ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+          increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                               ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/generation/block/LegacyTileData.java:312: warning: [removal] values() in PatternType has been deprecated and marked for removal
+              PatternType[] legacyPatternTypes = PatternType.values();
+                                                            ^
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:629: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                      () -> GameRule.getByName(name), null);
+                                    ^
+    where T is a type-variable:
+      T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:654: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                      () -> GameRule.getByName(availableRule), null);
+                                    ^
+    where T is a type-variable:
+      T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:682: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                      () -> GameRule.getByName(name), null);
+                                    ^
+    where T is a type-variable:
+      T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+  /root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:707: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                      () -> GameRule.getByName(availableRule), null);
+                                    ^
+    where T is a type-variable:
+      T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+  Note: Some input files use unchecked or unsafe operations.
+  5 errors
+  9 warnings
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':core:compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+                    "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                 ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+                    "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                          ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+        increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                    ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+        increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                             ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/generation/block/LegacyTileData.java:312: warning: [removal] values() in PatternType has been deprecated and marked for removal
+            PatternType[] legacyPatternTypes = PatternType.values();
+                                                          ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:23: error: ImportedFeaturePolicy is not abstract and does not override abstract method placement(int,int) in NativeImportedFeaturePolicy
+public class ImportedFeaturePolicy implements NativeImportedFeaturePolicy<IrisDimension> {
+       ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:24: error: constructor Placement in record Placement cannot be applied to given types;
+    private static final Placement UNGUARDED = new Placement(false, false, null, null, null, null);
+                                               ^
+  required: boolean,boolean,IntBinaryOperator,IntBinaryOperator,NativeBlockPositionPredicate,NativeBlockPositionPredicate,IntPredicate
+  found:    boolean,boolean,<null>,<null>,<null>,<null>
+  reason: actual and formal argument lists differ in length
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:107: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/structure/nativegen/ImportedFeaturePolicy.java:118: error: constructor Placement in record Placement cannot be applied to given types;
+        return new Placement(!staticObjects.isEmpty() || stack != null, stack != null,
+               ^
+  required: boolean,boolean,IntBinaryOperator,IntBinaryOperator,NativeBlockPositionPredicate,NativeBlockPositionPredicate,IntPredicate
+  found:    boolean,boolean,(x,z)->Eng[...]Y + 1,(x,z)->Eng[...]Y + 1,NativeBlockPositionPredicate,(x,y,z)->s[...]ing()
+  reason: actual and formal argument lists differ in length
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:629: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(name), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:654: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(availableRule), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:682: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(name), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:707: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(availableRule), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/platform/bukkit/nms/v1X/NMSBinding1X.java:61: error: NMSBinding1X is not abstract and does not override abstract method getTagKeys(String) in NativeRegistryAccess
+public class NMSBinding1X implements INMSBinding {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+5 errors
+9 warnings
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:89)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:50)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:46)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:36)
+	at org.gradle.jvm.toolchain.internal.DefaultToolchainJavaCompiler.execute(DefaultToolchainJavaCompiler.java:57)
+	at org.gradle.api.tasks.compile.JavaCompile.lambda$createToolchainCompiler$3(JavaCompile.java:206)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompiler.execute(CleaningJavaCompiler.java:53)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalCompilerFactory.lambda$createRebuildAllCompiler$0(IncrementalCompilerFactory.java:55)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:70)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:44)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:66)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:64)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler.execute(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:224)
+	at org.gradle.api.tasks.compile.JavaCompile.performIncrementalCompilation(JavaCompile.java:165)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:150)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:259)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:244)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:227)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:210)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:176)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:167)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:137)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:134)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:134)
+	at org.gradle.internal.execution.steps.ExecuteStep$Mutable.execute(ExecuteStep.java:80)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:39)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:42)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:24)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:104)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:104)
+	at org.gradle.internal.Try$Success.map(Try.java:170)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:88)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Left.fold(Either.java:116)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:70)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:32)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:69)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:37)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:79)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:65)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNonEmptySources(SkipEmptyMutableWorkStep.java:210)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:90)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:53)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$executeMutable$0(AssignMutableWorkspaceStep.java:34)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:305)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:30)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:21)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 30 more
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3m 21s
+21 actionable tasks: 21 executed
+EXIT=1

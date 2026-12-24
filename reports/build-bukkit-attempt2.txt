@@ -1,0 +1,484 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.5.1-bin/iq79hdu3mqx29lgffhp8bfmx/gradle-9.5.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+VolmLib: /root/ChadStack/VolmLib-4.3.8 @ c870eef
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:compileTestJava UP-TO-DATE
+> Task :buildSrc:compileTestGroovy NO-SOURCE
+> Task :buildSrc:processTestResources NO-SOURCE
+> Task :buildSrc:testClasses UP-TO-DATE
+> Task :buildSrc:test UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+> Task :VolmLib-4.3.8:packaging:compileJava
+> Task :VolmLib-4.3.8:packaging:packedRuntimeTemplate
+> Task :VolmLib-4.3.8:packaging:pluginDescriptors
+> Task :VolmLib-4.3.8:packaging:processResources
+> Task :VolmLib-4.3.8:packaging:classes
+> Task :VolmLib-4.3.8:packaging:jar
+> Task :VolmLib-4.3.8:shared:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:native-terrain-api:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:shared:processNativeNoiseResources NO-SOURCE
+> Task :adapters:bukkit:plugin:processResources UP-TO-DATE
+> Task :processResources NO-SOURCE
+> Task :spi:processResources NO-SOURCE
+> Task :probe:processResources UP-TO-DATE
+> Task :core:agent:processResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_2_R1:processResources NO-SOURCE
+> Task :adapters:bukkit:plugin:processTestResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_2_R1:processTestResources NO-SOURCE
+> Task :spi:processTestResources NO-SOURCE
+> Task :generateVolmLibStamp
+> Task :processTestResources NO-SOURCE
+> Task :verifyLoggingPolicy
+> Task :core:generateTemplates UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_3_R1:processResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:processOfflineResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:processTestResources NO-SOURCE
+> Task :VolmLib-4.3.8:shared:packageNativeNoise
+> Task :VolmLib-4.3.8:native-minecraft26_2-sources:nativeSources
+> Task :adapters:bukkit:nms:v26_3_R1:unpackHeadlessNativeSources
+> Task :verifyNativeBoundary
+> Task :compileJava NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :adapters:compileJava NO-SOURCE
+> Task :compileTestJava NO-SOURCE
+> Task :adapters:bukkit:nms:compileJava NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :adapters:bukkit:compileJava NO-SOURCE
+> Task :core:agent:compileJava UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :core:agent:classes UP-TO-DATE
+> Task :core:agent:jar UP-TO-DATE
+
+> Task :VolmLib-4.3.8:native:v26_2_R1:paperweightUserdevSetup
+Completed setup in 275ms
+Copied artifacts to project cache in 34ms
+
+> Task :VolmLib-4.3.8:native-common:paperweightUserdevSetup
+Skipping applyDevBundlePatches (up-to-date)
+Completed setup in 271ms
+Copied artifacts to project cache in 29ms
+
+> Task :VolmLib-4.3.8:native-common:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:native:v26_2_R1:processResources NO-SOURCE
+
+> Task :VolmLib-4.3.8:native:v26_3_R1:paperweightUserdevSetup
+Skipping applyDevBundlePatches (up-to-date)
+Completed setup in 278ms
+Copied artifacts to project cache in 33ms
+
+> Task :adapters:bukkit:nms:v26_2_R1:paperweightUserdevSetup UP-TO-DATE
+> Task :VolmLib-4.3.8:native:v26_3_R1:processResources NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:paperweightUserdevSetup UP-TO-DATE
+> Task :VolmLib-4.3.8:native-api:compileJava
+> Task :VolmLib-4.3.8:native-api:processResources NO-SOURCE
+> Task :VolmLib-4.3.8:native-api:classes
+> Task :VolmLib-4.3.8:native-api:jar
+> Task :spi:compileJava UP-TO-DATE
+> Task :spi:classes UP-TO-DATE
+> Task :spi:jar UP-TO-DATE
+> Task :spi:compileTestJava UP-TO-DATE
+> Task :spi:testClasses UP-TO-DATE
+> Task :spi:test
+> Task :spi:check
+
+> Task :VolmLib-4.3.8:shared:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :VolmLib-4.3.8:shared:classes
+
+> Task :VolmLib-4.3.8:native-terrain-api:compileJava
+Note: /root/ChadStack/VolmLib-4.3.8/native-terrain-api/src/main/java/art/arcane/volmlib/nativelib/terrain/BlockProperty.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :VolmLib-4.3.8:native-terrain-api:classes
+> Task :VolmLib-4.3.8:shared:compileNativeNoiseJava
+> Task :VolmLib-4.3.8:shared:nativeNoiseClasses
+> Task :VolmLib-4.3.8:native-terrain-api:jar
+> Task :VolmLib-4.3.8:shared:jar
+
+> Task :VolmLib-4.3.8:native-common:compileJava
+/root/ChadStack/VolmLib-4.3.8/native/common/src/main/java/art/arcane/volmlib/nativelib/common/protection/ReflectiveSpawnProtection.java:64: warning: [removal] ThreadDeath in java.lang has been deprecated and marked for removal
+            if (exception instanceof ThreadDeath death) {
+                                     ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :VolmLib-4.3.8:native-common:classes
+> Task :VolmLib-4.3.8:native-common:jar
+
+> Task :VolmLib-4.3.8:native:v26_2_R1:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /root/ChadStack/VolmLib-4.3.8/native/v26_2_R1/src/main/java/art/arcane/volmlib/nativelib/v26_2_R1/terrain/NativeBiomeAccessImpl.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :VolmLib-4.3.8:native:v26_2_R1:classes
+> Task :VolmLib-4.3.8:native:v26_2_R1:jar
+
+> Task :VolmLib-4.3.8:native:v26_3_R1:compileJava
+/root/ChadStack/VolmLib-4.3.8/native/v26_3_R1/src/main/java/art/arcane/volmlib/nativelib/v26_3_R1/terrain/InitialMobSpawner.java:97: warning: [removal] CHUNK_GEN in SpawnReason has been deprecated and marked for removal
+                                        level.addFreshEntityWithPassengers(mob, CreatureSpawnEvent.SpawnReason.CHUNK_GEN);
+                                                                                                              ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /root/ChadStack/VolmLib-4.3.8/native/v26_3_R1/src/main/java/art/arcane/volmlib/nativelib/v26_3_R1/terrain/NativeBiomeAccessImpl.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :VolmLib-4.3.8:native:v26_3_R1:classes
+> Task :VolmLib-4.3.8:native:v26_3_R1:jar
+> Task :generateNativeRuntime
+> Task :core:slimJar
+
+> Task :core:compileJava
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+                    "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                 ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:112: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+                    "settings.timeout-time", serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig()));
+                                                                                                          ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] spigot() in Bukkit has been deprecated and marked for removal
+        increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                    ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/pack/datapack/ServerConfigurator.java:256: warning: [removal] getConfig() in Spigot has been deprecated and marked for removal
+        increaseKeepAliveSpigot(serverConfigurationOption("spigot-settings"), Bukkit.spigot().getConfig(), timeoutConfiguration());
+                                                                                             ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/generation/block/LegacyTileData.java:312: warning: [removal] values() in PatternType has been deprecated and marked for removal
+            PatternType[] legacyPatternTypes = PatternType.values();
+                                                          ^
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:629: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(name), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:654: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(availableRule), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:682: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(name), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+/root/ChadStack/Iris-4.3.8/core/src/main/java/art/arcane/iris/world/runtime/WorldRuntimeControlService.java:707: warning: [removal] <T>getByName(@org.jetbrains.annotations.NotNull String) in GameRule has been deprecated and marked for removal
+                    () -> GameRule.getByName(availableRule), null);
+                                  ^
+  where T is a type-variable:
+    T extends Object declared in method <T>getByName(@org.jetbrains.annotations.NotNull String)
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+9 warnings
+
+> Task :adapters:bukkit:nms:v26_3_R1:compileJava NO-SOURCE
+> Task :adapters:bukkit:nms:v26_3_R1:classes UP-TO-DATE
+> Task :adapters:bukkit:nms:v26_2_R1:compileJava NO-SOURCE
+> Task :adapters:bukkit:nms:v26_2_R1:classes UP-TO-DATE
+> Task :core:generateGenerationBuildRevision
+> Task :core:generateLanguageGuides
+> Task :core:generateLanguageSourceManifest
+> Task :core:processResources
+> Task :core:classes
+> Task :probe:compileJava
+> Task :probe:classes
+> Task :core:verifyGenerationBuildRevision
+> Task :probe:jar
+
+> Task :adapters:bukkit:plugin:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :adapters:bukkit:plugin:classes
+> Task :adapters:bukkit:plugin:jar
+> Task :adapters:bukkit:nms:v26_3_R1:compileOfflineJava
+> Task :adapters:bukkit:nms:v26_3_R1:offlineClasses
+> Task :verifyNativeClassBoundary
+> Task :core:shadowJar
+> Task :generateNoiseNatives
+
+> Task :core:bukkitPurityRatchet
+Bukkit purity ratchet: 217 coupled files (at allowlist ceiling)
+
+> Task :core:jar
+> Task :core:compileTestFixturesJava
+> Task :core:processTestFixturesResources NO-SOURCE
+> Task :core:testFixturesClasses
+> Task :core:testFixturesJar
+
+> Task :adapters:bukkit:nms:v26_2_R1:compileTestJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :adapters:bukkit:nms:v26_2_R1:testClasses
+
+> Task :adapters:bukkit:plugin:compileTestJava
+/root/ChadStack/Iris-4.3.8/adapters/bukkit/plugin/src/test/java/art/arcane/iris/FailedEnableLockTest.java:78: warning: [removal] AsyncPlayerPreLoginEvent(@org.jetbrains.annotations.NotNull String,@org.jetbrains.annotations.NotNull InetAddress,@org.jetbrains.annotations.NotNull UUID,boolean,@org.jetbrains.annotations.NotNull PlayerProfile) in AsyncPlayerPreLoginEvent has been deprecated and marked for removal
+        AsyncPlayerPreLoginEvent login = new AsyncPlayerPreLoginEvent(
+                                         ^
+/root/ChadStack/Iris-4.3.8/adapters/bukkit/plugin/src/test/java/art/arcane/iris/world/IrisStartupAdmissionListenerTest.java:71: warning: [removal] AsyncPlayerPreLoginEvent(@org.jetbrains.annotations.NotNull String,@org.jetbrains.annotations.NotNull InetAddress,@org.jetbrains.annotations.NotNull UUID,boolean,@org.jetbrains.annotations.NotNull PlayerProfile) in AsyncPlayerPreLoginEvent has been deprecated and marked for removal
+        return new AsyncPlayerPreLoginEvent(
+               ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+2 warnings
+
+> Task :adapters:bukkit:plugin:testClasses
+
+> Task :core:compileExternalProviderTestJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :adapters:bukkit:nms:v26_3_R1:compileTestJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :adapters:bukkit:nms:v26_3_R1:testClasses
+[Iris] The server did not reach its post-world-close boundary; retaining the runtime and plugin class loader until JVM exit.
+[Iris] Runtime cleanup is incomplete; retaining services, pools and the plugin class loader until JVM exit.
+[Iris] Owned background work has not completed cleanup; retaining the plugin class loader until JVM exit.
+[Iris] Owned background work has not completed cleanup; retaining the plugin class loader until JVM exit.
+WARNING: A restricted method in java.lang.foreign.Linker has been called
+WARNING: java.lang.foreign.Linker::downcallHandle has been called by art.arcane.iris.platform.agent.AttachSignalTest in an unnamed module (file:/root/ChadStack/Iris-4.3.8/adapters/bukkit/plugin/build/classes/java/test/)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.jline.nativ.JLineNativeLoader in an unnamed module (file:/root/.gradle/caches/modules-2/files-2.1/org.jline/jline-native/3.27.1/d0b198908023385a089379a1c854aadc7a7dd99b/jline-native-3.27.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.jline.nativ.JLineNativeLoader in an unnamed module (file:/root/.gradle/caches/modules-2/files-2.1/org.jline/jline-native/3.27.1/d0b198908023385a089379a1c854aadc7a7dd99b/jline-native-3.27.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/root/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.8/fc0a71dad90a2cf41d82a76156a0e700af8e4f8d/joml-1.10.8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/root/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.8/fc0a71dad90a2cf41d82a76156a0e700af8e4f8d/joml-1.10.8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+> Task :adapters:bukkit:plugin:test
+> Task :adapters:bukkit:plugin:check
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.jline.nativ.JLineNativeLoader in an unnamed module (file:/root/.gradle/caches/modules-2/files-2.1/org.jline/jline-native/3.27.1/d0b198908023385a089379a1c854aadc7a7dd99b/jline-native-3.27.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.jline.nativ.JLineNativeLoader in an unnamed module (file:/root/.gradle/caches/modules-2/files-2.1/org.jline/jline-native/3.27.1/d0b198908023385a089379a1c854aadc7a7dd99b/jline-native-3.27.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/root/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.9/438e036486bad66b189bff385dd07dea4f74a146/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/root/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.9/438e036486bad66b189bff385dd07dea4f74a146/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+
+> Task :core:compileTestJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :jar
+ProGuard, version 7.10.0
+
+> Task :core:processExternalProviderTestResources NO-SOURCE
+> Task :core:externalProviderTestClasses
+> Task :core:processTestResources
+> Task :core:testClasses
+> Task :adapters:bukkit:nms:v26_2_R1:test
+> Task :adapters:bukkit:nms:v26_3_R1:test
+
+> Task :core:externalProviderTest
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: Using incubator modules: jdk.incubator.vector
+
+> Task :core:minecraftPurityRatchet
+Minecraft purity ratchet: 0 coupled files (at allowlist ceiling)
+
+> Task :core:test
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: Using incubator modules: jdk.incubator.vector
+
+> Task :adapters:bukkit:nms:v26_2_R1:check
+
+> Task :jar
+Warning: art.arcane.iris.generation.bake.ChunkPlanes$Plane: can't find referenced method 'long getAcquire(long[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.bake.ChunkPlanes$Plane: can't find referenced method 'void getAndBitwiseOrRelease(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.bake.ChunkPlanes$Plane: can't find referenced method 'void setRelease(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.chunk.SectionBuffer: can't find referenced method 'int getOpaque(int[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.chunk.SectionBuffer: can't find referenced method 'short[] compareAndExchange(short[][],int,short[],short[])' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.chunk.SectionBuffer: can't find referenced method 'int compareAndExchange(int[],int,int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.mantle.CaveDensityGrid$Column: can't find referenced method 'double getOpaque(double[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.mantle.CaveDensityGrid$Column: can't find referenced method 'void setOpaque(double[],int,double)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBaseHeights: can't find referenced method 'int getAcquire(int[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBaseHeights: can't find referenced method 'long getAcquire(long[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBaseHeights: can't find referenced method 'boolean compareAndSet(int[],int,int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBaseHeights: can't find referenced method 'void setRelease(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBaseHeights: can't find referenced method 'void setRelease(int[],int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'int getAcquire(int[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'long getAcquire(long[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'java.lang.Object getAcquire(java.lang.Object[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'boolean compareAndSet(int[],int,int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'void setRelease(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'void setRelease(java.lang.Object[],int,java.lang.Object)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedBoundsBiomes: can't find referenced method 'void setRelease(int[],int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedCornerBounds: can't find referenced method 'int getAcquire(int[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedCornerBounds: can't find referenced method 'long getAcquire(long[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedCornerBounds: can't find referenced method 'boolean compareAndSet(int[],int,int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedCornerBounds: can't find referenced method 'void setRelease(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.generation.runtime.SharedCornerBounds: can't find referenced method 'void setRelease(int[],int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.iris.platform.agent.AttachSignal: can't find referenced method 'int invokeExact(int,java.lang.foreign.MemorySegment,java.lang.foreign.MemorySegment)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.iris.util.slimjar.injector.loader.UnsafeInjectable: can't find referenced method 'java.lang.Object invoke(java.lang.ClassLoader)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.bukkit.PlaceholderApiBinding: can't find referenced method 'java.lang.String invokeExact(org.bukkit.OfflinePlayer,java.lang.String)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DAtomic: can't find referenced method 'java.lang.Object getAcquire(java.lang.Object[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DAtomic: can't find referenced method 'boolean compareAndSet(java.lang.Object[],int,java.lang.Void,java.lang.Object)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DAtomic: can't find referenced method 'boolean compareAndSet(byte[],int,byte,byte)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DAtomic: can't find referenced method 'byte getAcquire(byte[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DAtomic: can't find referenced method 'void setRelease(byte[],int,byte)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DAtomic: can't find referenced method 'void setRelease(java.lang.Object[],int,java.lang.Object)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DDouble: can't find referenced method 'byte getAcquire(byte[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DDouble: can't find referenced method 'double getVolatile(double[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DDouble: can't find referenced method 'boolean compareAndSet(byte[],int,byte,byte)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DDouble: can't find referenced method 'void setRelease(double[],int,double)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.cache.ChunkCache2DDouble: can't find referenced method 'void setRelease(byte[],int,byte)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.FlaggedChunk: can't find referenced method 'long getVolatile(long[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.FlaggedChunk: can't find referenced method 'long compareAndExchange(long[],int,long,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.FlaggedChunk: can't find referenced method 'void getAndBitwiseAnd(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.FlaggedChunk: can't find referenced method 'boolean compareAndSet(long[],int,long,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.FlaggedChunk: can't find referenced method 'void setVolatile(long[],int,long)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.FlaggedChunk: can't find referenced method 'java.lang.Object compareAndExchange(art.arcane.volmlib.util.mantle.FlaggedChunk,java.lang.Object,java.lang.Object)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.MantleChunkSupport: can't find referenced method 'boolean compareAndSet(art.arcane.volmlib.util.mantle.MantleChunkSupport,int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.MantleChunkSupport: can't find referenced method 'int compareAndExchange(art.arcane.volmlib.util.mantle.MantleChunkSupport,int,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.mantle.MantleChunkSupport: can't find referenced method 'void getAndAdd(art.arcane.volmlib.util.mantle.MantleChunkSupport,int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.noise.BillowBatch: can't find referenced method 'void invokeExact(long)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.BillowBatch: can't find referenced method 'long invokeExact()' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.BillowBatch: can't find referenced method 'void invokeExact(long,java.lang.foreign.MemorySegment,java.lang.foreign.MemorySegment,int,int,int,double)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.BillowBatch: can't find referenced method 'int invokeExact(long,long,int,java.lang.foreign.MemorySegment,java.lang.foreign.MemorySegment,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.FractalBillowSimplexNoise: can't find referenced method 'double invokeExact(long,double,double,int,double)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.NativeBillowLoader: can't find referenced method 'double invokeExact(long,double,double,int,double)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoise: can't find referenced method 'long invokeExact(java.lang.foreign.MemorySegment,long)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoise: can't find referenced method 'int invokeExact()' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoise: can't find referenced method 'int invokeExact(java.lang.foreign.MemorySegment,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoiseProgram: can't find referenced method 'void invokeExact(java.lang.foreign.MemorySegment)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoiseProgram: can't find referenced method 'void invokeExact(long)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoiseProgram: can't find referenced method 'long invokeExact(long,double,double,double,double,double,double,int,int,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.GpuNoiseProgram: can't find referenced method 'long invokeExact(long,double,double,double,int,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseBackend: can't find referenced method 'int invokeExact(java.lang.foreign.MemorySegment,long)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseBackend: can't find referenced method 'long invokeExact(int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseBackend: can't find referenced method 'long invokeExact(java.lang.foreign.MemorySegment,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseBackend: can't find referenced method 'long invokeExact(java.lang.foreign.MemorySegment,double,double,double,int,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseBackend: can't find referenced method 'long invokeExact(java.lang.foreign.MemorySegment,double,double,double,double,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseBackend: can't find referenced method 'long invokeExact(java.lang.foreign.MemorySegment,double,double,double,double,double,double,int,int,int)' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.noise.program.NativeNoiseLoader: can't find referenced method 'int invokeExact()' in library class java.lang.invoke.MethodHandle
+Warning: art.arcane.volmlib.util.parallel.AtomicBooleanArray: can't find referenced method 'boolean getVolatile(boolean[],int)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.parallel.AtomicBooleanArray: can't find referenced method 'void setVolatile(boolean[],int,boolean)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.parallel.AtomicBooleanArray: can't find referenced method 'boolean getAndSet(boolean[],int,boolean)' in library class java.lang.invoke.VarHandle
+Warning: art.arcane.volmlib.util.parallel.AtomicBooleanArray: can't find referenced method 'boolean compareAndSet(boolean[],int,boolean,boolean)' in library class java.lang.invoke.VarHandle
+Warning: there were 72 unresolved references to library class members.
+         You probably need to update the library versions.
+         Alternatively, you may have to specify the option 
+         '-dontskipnonpubliclibraryclassmembers'.
+         (https://www.guardsquare.com/proguard/manual/troubleshooting#unresolvedlibraryclassmember)
+
+> Task :core:test
+
+IrisSettingsRewriteFailureTest > anUnwritableSettingsFileIsReported FAILED
+    org.mockito.exceptions.verification.WantedButNotInvoked at IrisSettingsRewriteFailureTest.java:64
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8 (file:/root/.gradle/caches/modules-2/files-2.1/com.googlecode.concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.4.2/2eaf3d3c9746d526ff7e5b93931d482c3887e6ac/concurrentlinkedhashmap-lru-1.4.2.jar)
+WARNING: Please consider reporting this to the maintainers of class com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: A restricted method in java.lang.foreign.SymbolLookup has been called
+WARNING: java.lang.foreign.SymbolLookup::libraryLookup has been called by art.arcane.volmlib.util.noise.NativeNoiseLibrary in an unnamed module (file:/root/ChadStack/VolmLib-4.3.8/shared/build/libs/shared-local-SNAPSHOT.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8 (file:/root/.gradle/caches/modules-2/files-2.1/com.googlecode.concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.4.2/2eaf3d3c9746d526ff7e5b93931d482c3887e6ac/concurrentlinkedhashmap-lru-1.4.2.jar)
+WARNING: Please consider reporting this to the maintainers of class com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: A restricted method in java.lang.foreign.SymbolLookup has been called
+WARNING: java.lang.foreign.SymbolLookup::libraryLookup has been called by art.arcane.volmlib.util.noise.NativeNoiseLibrary in an unnamed module (file:/root/ChadStack/VolmLib-4.3.8/shared/build/libs/shared-local-SNAPSHOT.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+
+> Task :adapters:bukkit:nms:v26_3_R1:check
+
+> Task :core:test
+
+PackResourceCleanupTest > restoreCopyFailureRollsBackCreatedDestinations FAILED
+    java.nio.file.NoSuchFileException at PackResourceCleanupTest.java:232
+
+PackResourceCleanupTest > restoreSourceRemovalFailureRollsBackDestinationsAndPreservesDump FAILED
+    java.nio.file.NoSuchFileException at PackResourceCleanupTest.java:259
+
+> Task :jar
+Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar: 11100638 -> 9354051 bytes; shrink applied (280 classes, 72 tolerated warnings, 0 advice classes restored); 13 unused dependency classes and 0 unused native libraries removed
+
+> Task :verifyDistributionPackaging
+Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar: Jar exceeds 7500000 byte budget: 9354051 (Spigot cap); the budget applies to the selected distribution
+
+> Task :verifyBukkitArtifact
+Verified Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar packaging and class reference graph
+
+> Task :packedJar
+Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar: selected XZ (10719939 -> 5742547 bytes); 83 bootstrap classes (190835 bytes) retained
+
+> Task :verifyPluginJars
+> Task :check
+
+> Task :core:test
+
+7634 tests completed, 3 failed, 20 skipped
+
+> Task :core:test FAILED
+
+[Incubating] Problems report is available at: file:///root/ChadStack/Iris-4.3.8/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':core:test'.
+> There were failing tests. See the report at: file:///root/ChadStack/Iris-4.3.8/core/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 14m 54s
+78 actionable tasks: 64 executed, 14 up-to-date
+EXIT=1

@@ -1,0 +1,273 @@
+Applying patches
+Starting org.bukkit.craftbukkit.Main
+2026-12-24T12:00:38.094958141Z ServerMain WARN Advanced terminal features are not available in this environment
+[12:00:38 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS; Eclipse Adoptium Temurin-25.0.5.1+2) on Linux 7.0.0-1024-azure (amd64)
+[12:00:38 INFO]: [bootstrap] Loading Purpur 26.3-2662-HEAD@f819952 (2026-12-07T20:43:50Z) for Minecraft 26.3
+[12:00:38 INFO]: [PluginInitializerManager] Initializing plugins...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by art.arcane.iris.Iris.xz.PackedRuntime (file:/root/ChadStack/purpur-smoke-26.3/plugins/Iris%20v4.3.8%20%5BCraftBukkit%5D%2026.1.2-26.3.jar)
+WARNING: Please consider reporting this to the maintainers of class art.arcane.iris.Iris.xz.PackedRuntime
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+Dec 24, 2026 12:00:39 PM art.arcane.iris.Iris.xz.PackedRuntime install
+INFO: Loaded embedded XZ runtime: 8e64eb1b0715af2eb64abade12d17d4696a06134c5595c6271c1d0e96adc6d9f.jar
+[12:00:39 INFO]: [Iris] Downloading https://repo1.maven.org/maven2/de/crazydev22/slimjar/jar-relocator/2.1.9/jar-relocator-2.1.9.jar
+[12:00:39 INFO]: [Iris] Downloading https://repo1.maven.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar
+[12:00:39 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/ow2/asm/asm/9.8/asm-9.8.jar
+[12:00:39 INFO]: [Iris] Downloading https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar
+[12:00:39 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar
+[12:00:39 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/de/crazydev22/slimjar/jar-relocator/2.1.9/jar-relocator-2.1.9.jar
+[12:00:40 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.jar
+[12:00:40 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar
+[12:00:40 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/bstats/bstats-bukkit/3.2.1/bstats-bukkit-3.2.1.jar
+[12:00:41 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar
+[12:00:41 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/bstats/bstats-base/3.2.1/bstats-base-3.2.1.jar
+[12:00:41 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/bstats/bstats-base/3.2.1/relocated/Iris/bstats-base-3.2.1.jar
+[12:00:41 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/bstats/bstats-bukkit/3.2.1/relocated/Iris/bstats-bukkit-3.2.1.jar
+[12:00:41 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/apache/commons/commons-lang3/3.20.0/relocated/Iris/commons-lang3-3.20.0.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/jspecify/jspecify/1.0.0/relocated/Iris/jspecify-1.0.0.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/github/ben-manes/caffeine/caffeine/3.2.4/relocated/Iris/caffeine-3.2.4.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[12:00:42 INFO]: [Iris] Downloading https://repo.papermc.io/repository/maven-public/io/papermc/paperlib/1.0.8/paperlib-1.0.8.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/examination-api/1.3.0/relocated/Iris/examination-api-1.3.0.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/io/papermc/paperlib/1.0.8/relocated/Iris/paperlib-1.0.8.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/examination-string/1.3.0/relocated/Iris/examination-string-1.3.0.jar
+[12:00:42 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-key/4.26.1/relocated/Iris/adventure-key-4.26.1.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-minimessage/4.26.1/adventure-text-minimessage-4.26.1.jar
+[12:00:42 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar
+[12:00:43 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-text-minimessage/4.26.1/relocated/Iris/adventure-text-minimessage-4.26.1.jar
+[12:00:43 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-legacy/4.26.1/adventure-text-serializer-legacy-4.26.1.jar
+[12:00:43 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-text-serializer-legacy/4.26.1/relocated/Iris/adventure-text-serializer-legacy-4.26.1.jar
+[12:00:43 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/java/dev/jna/jna/5.17.0/relocated/Iris/jna-5.17.0.jar
+[12:00:43 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/kyori/adventure-text-serializer-plain/4.26.1/adventure-text-serializer-plain-4.26.1.jar
+[12:00:43 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-text-serializer-plain/4.26.1/relocated/Iris/adventure-text-serializer-plain-4.26.1.jar
+[12:00:43 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-api/4.26.1/relocated/Iris/adventure-api-4.26.1.jar
+[12:00:43 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/jaxen/jaxen/2.0.6/jaxen-2.0.6.jar
+[12:00:43 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/jaxen/jaxen/2.0.6/relocated/Iris/jaxen-2.0.6.jar
+[12:00:44 INFO]: [Iris] Downloading https://repo.codemc.io/repository/maven-public/com/dfsek/paralithic/0.8.1/paralithic-0.8.1.jar
+[12:00:44 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar
+[12:00:44 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/formdev/flatlaf-extras/3.7.2/flatlaf-extras-3.7.2.jar
+[12:00:44 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/java/dev/jna/jna-platform/5.17.0/relocated/Iris/jna-platform-5.17.0.jar
+[12:00:44 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/github/weisj/jsvg/2.1.0/jsvg-2.1.0.jar
+[12:00:44 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar
+[12:00:44 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/slf4j/slf4j-api/2.0.17/relocated/Iris/slf4j-api-2.0.17.jar
+[12:00:44 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/github/oshi/oshi-core/6.9.0/relocated/Iris/oshi-core-6.9.0.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/commons-io/commons-io/2.22.0/commons-io-2.22.0.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/github/weisj/jsvg/2.1.0/relocated/Iris/jsvg-2.1.0.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/formdev/flatlaf-extras/3.7.2/relocated/Iris/flatlaf-extras-3.7.2.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/formdev/flatlaf/3.7.2/flatlaf-3.7.2.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/commons-io/commons-io/2.22.0/relocated/Iris/commons-io-2.22.0.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/dom4j/dom4j/2.2.0/dom4j-2.2.0.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/formdev/flatlaf/3.7.2/relocated/Iris/flatlaf-3.7.2.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/annotations/24.0.1/annotations-24.0.1.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/it/unimi/dsi/fastutil/8.5.18/relocated/Iris/fastutil-8.5.18.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/fulcrumgenomics/jlibdeflate/0.2.0/jlibdeflate-0.2.0.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy/1.18.11/byte-buddy-1.18.11.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/jetbrains/annotations/24.0.1/relocated/Iris/annotations-24.0.1.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/dom4j/dom4j/2.2.0/relocated/Iris/dom4j-2.2.0.jar
+[12:00:45 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/fulcrumgenomics/jlibdeflate/0.2.0/relocated/Iris/jlibdeflate-0.2.0.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy-agent/1.18.11/byte-buddy-agent-1.18.11.jar
+[12:00:45 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/ow2/asm/asm/9.10.1/relocated/Iris/asm-9.10.1.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/dfsek/paralithic/0.8.1/relocated/Iris/paralithic-0.8.1.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/at/yawk/lz4/lz4-java/1.8.1/relocated/Iris/lz4-java-1.8.1.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/bytebuddy/byte-buddy-agent/1.18.11/relocated/Iris/byte-buddy-agent-1.18.11.jar
+[12:00:46 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.4.2/concurrentlinkedhashmap-lru-1.4.2.jar
+[12:00:46 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar
+[12:00:46 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/zeroturnaround/zt-zip/1.18.2/zt-zip-1.18.2.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.4.2/relocated/Iris/concurrentlinkedhashmap-lru-1.4.2.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/zeroturnaround/zt-zip/1.18.2/relocated/Iris/zt-zip-1.18.2.jar
+[12:00:46 INFO]: [Iris] Downloading https://maven-central.storage-download.googleapis.com/maven2/com/google/errorprone/error_prone_annotations/2.49.0/error_prone_annotations-2.49.0.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/google/errorprone/error_prone_annotations/2.49.0/relocated/Iris/error_prone_annotations-2.49.0.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/google/code/gson/gson/2.14.0/relocated/Iris/gson-2.14.0.jar
+[12:00:46 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/bytebuddy/byte-buddy/1.18.11/relocated/Iris/byte-buddy-1.18.11.jar
+[12:00:46 INFO]: [Iris] Native noise kernels for linux-x86_64: 554 KiB in 219 ms from raw.githubusercontent.com
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.pom
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-opengl/3.4.3/lwjgl-opengl-3.4.3.pom
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-egl/3.4.3/lwjgl-egl-3.4.3.pom
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-jawt/3.4.3/lwjgl-jawt-3.4.3.pom
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3-natives-linux.jar
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-opengl/3.4.3/lwjgl-opengl-3.4.3.jar
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-opengl/3.4.3/lwjgl-opengl-3.4.3-natives-linux.jar
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-egl/3.4.3/lwjgl-egl-3.4.3.jar
+[12:00:47 INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/lwjgl/lwjgl-jawt/3.4.3/lwjgl-jawt-3.4.3.jar
+[12:00:48 INFO]: [PluginInitializerManager] Initialized 1 plugin
+[12:00:48 INFO]: [PluginInitializerManager] Paper plugins (1):
+ - Iris (4.3.8)
+Dec 24, 2026 12:00:48 PM art.arcane.iris.Iris.xz.PackedRuntime install
+INFO: Loaded embedded XZ runtime: 8e64eb1b0715af2eb64abade12d17d4696a06134c5595c6271c1d0e96adc6d9f.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/ow2/asm/asm/9.8/asm-9.8.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/de/crazydev22/slimjar/jar-relocator/2.1.9/jar-relocator-2.1.9.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/bstats/bstats-base/3.2.1/relocated/Iris/bstats-base-3.2.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/bstats/bstats-bukkit/3.2.1/relocated/Iris/bstats-bukkit-3.2.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/jaxen/jaxen/2.0.6/relocated/Iris/jaxen-2.0.6.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/examination-api/1.3.0/relocated/Iris/examination-api-1.3.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/jspecify/jspecify/1.0.0/relocated/Iris/jspecify-1.0.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/github/ben-manes/caffeine/caffeine/3.2.4/relocated/Iris/caffeine-3.2.4.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/examination-string/1.3.0/relocated/Iris/examination-string-1.3.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-key/4.26.1/relocated/Iris/adventure-key-4.26.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-text-minimessage/4.26.1/relocated/Iris/adventure-text-minimessage-4.26.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-text-serializer-legacy/4.26.1/relocated/Iris/adventure-text-serializer-legacy-4.26.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/io/papermc/paperlib/1.0.8/relocated/Iris/paperlib-1.0.8.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-text-serializer-plain/4.26.1/relocated/Iris/adventure-text-serializer-plain-4.26.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/kyori/adventure-api/4.26.1/relocated/Iris/adventure-api-4.26.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/jetbrains/annotations/24.0.1/relocated/Iris/annotations-24.0.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/ow2/asm/asm/9.10.1/relocated/Iris/asm-9.10.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/dfsek/paralithic/0.8.1/relocated/Iris/paralithic-0.8.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/github/weisj/jsvg/2.1.0/relocated/Iris/jsvg-2.1.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/formdev/flatlaf-extras/3.7.2/relocated/Iris/flatlaf-extras-3.7.2.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/googlecode/concurrentlinkedhashmap/concurrentlinkedhashmap-lru/1.4.2/relocated/Iris/concurrentlinkedhashmap-lru-1.4.2.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/apache/commons/commons-lang3/3.20.0/relocated/Iris/commons-lang3-3.20.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/formdev/flatlaf/3.7.2/relocated/Iris/flatlaf-3.7.2.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/java/dev/jna/jna/5.17.0/relocated/Iris/jna-5.17.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/google/errorprone/error_prone_annotations/2.49.0/relocated/Iris/error_prone_annotations-2.49.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/google/code/gson/gson/2.14.0/relocated/Iris/gson-2.14.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/dom4j/dom4j/2.2.0/relocated/Iris/dom4j-2.2.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/java/dev/jna/jna-platform/5.17.0/relocated/Iris/jna-platform-5.17.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/commons-io/commons-io/2.22.0/relocated/Iris/commons-io-2.22.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/slf4j/slf4j-api/2.0.17/relocated/Iris/slf4j-api-2.0.17.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/github/oshi/oshi-core/6.9.0/relocated/Iris/oshi-core-6.9.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/bytebuddy/byte-buddy-agent/1.18.11/relocated/Iris/byte-buddy-agent-1.18.11.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/com/fulcrumgenomics/jlibdeflate/0.2.0/relocated/Iris/jlibdeflate-0.2.0.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/org/zeroturnaround/zt-zip/1.18.2/relocated/Iris/zt-zip-1.18.2.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/at/yawk/lz4/lz4-java/1.8.1/relocated/Iris/lz4-java-1.8.1.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/net/bytebuddy/byte-buddy/1.18.11/relocated/Iris/byte-buddy-1.18.11.jar
+[12:00:48 INFO]: [Iris] Loaded library plugins/Iris/cache/libraries/it/unimi/dsi/fastutil/8.5.18/relocated/Iris/fastutil-8.5.18.jar
+[Iris/DEBUG]     Installing Data Pack Vanilla Dimension Types
+[Iris/DEBUG]     Installing Data Pack MCMeta: /root/ChadStack/purpur-smoke-26.3/world/datapacks/.iris-stage-b0c3071e-b9af-4d61-b090-2974ec809f6a/pack.mcmeta
+[12:00:48 INFO]: [Iris] Iris startup datapack is INSTALLED at /root/ChadStack/purpur-smoke-26.3/world/datapacks/iris
+[12:00:50 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[12:00:51 INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[12:00:51 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 355.4ms
+[12:00:51 INFO]: Found new data pack file/iris, loading it automatically
+[12:00:51 INFO]: Found new data pack paper, loading it automatically
+[12:00:51 INFO]: No existing world data, creating new world
+[12:00:52 INFO]: Loaded 1866 advancements
+[12:00:52 INFO]: Starting minecraft server version 26.3
+[12:00:52 WARN]: ****************************
+[12:00:52 WARN]: YOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[12:00:52 WARN]: YOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[12:00:52 WARN]: FOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[12:00:52 WARN]: ****************************
+[12:00:52 INFO]: Loading properties
+[12:00:52 INFO]: This server is running Purpur version 26.3-2662-HEAD@f819952 (2026-12-07T20:43:50Z) (Implementing API version 26.3.build.2662-stable)
+[12:00:52 INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[12:00:52 INFO]: Using 4 threads for Netty based IO
+[12:00:52 INFO]: Server Ping Player Sample Count: 12
+[12:00:52 INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[12:00:52 INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[12:00:53 INFO]: Default game type: SURVIVAL
+[12:00:53 INFO]: Generating keypair
+[12:00:53 INFO]: Starting Minecraft server on *:25565
+[12:00:53 INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[12:00:53 INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[12:00:53 INFO]: [Iris] Loading server plugin Iris v4.3.8
+[12:00:53 INFO]: [Iris] Enabling Iris v4.3.8
+[12:00:53 INFO]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [38;5;15mInstalling Java Agent...[0m
+[12:00:53 INFO]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [38;5;15mNote: JVM [Attach Listener/ERROR] [STDERR] warning lines during this step are expected and not Iris errors.[0m
+[12:00:53 ERROR]: [STDERR] [sun.instrument.InstrumentationImpl] WARNING: A Java agent has been loaded dynamically (/root/ChadStack/purpur-smoke-26.3/plugins/Iris/agent.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[12:00:54 INFO]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [38;5;15mSIMD: scalar kernels active; add --add-modules jdk.incubator.vector to JVM flags to enable vectorized generation kernels[0m
+[12:00:54 WARN]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [0mUpdated /root/ChadStack/purpur-smoke-26.3/spigot.yml settings.timeout-time: 60 -> 300 seconds. Takes effect after a server restart.
+[12:00:54 WARN]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [0mDisable autoConfiguration.configureSpigotTimeoutTime in iris.json to manage this setting yourself.
+[12:00:54 WARN]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [0mUpdated /root/ChadStack/purpur-smoke-26.3/config/paper-global.yml watchdog.early-warning-delay: 10000 -> 180000 milliseconds. Takes effect after a server restart.
+[12:00:54 WARN]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [0mDisable autoConfiguration.configurePaperWatchdogDelay in iris.json to manage this setting yourself.
+[12:00:54 INFO]: [38;5;8m[[38;5;10mIris[38;5;8m][38;5;7m: [38;5;15mPaper loaded the Iris datapack during bootstrap; skipping the legacy startup install.[0m
+[12:00:54 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [38;5;15mCustom Biomes: 0[0m
+[12:00:54 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [38;5;15m
+
+                [38;5;8m--[38;5;7m=[38;5;8m----                          -   ####
+        -[38;5;7m==[38;5;8m########[38;5;7m=         [38;5;11m***                 [38;5;8m-[38;5;7m=  [38;5;8m####    [38;5;3m Iris, [38;5;14mDimension Engine [38;5;9m[4.3]
+      [38;5;7m=[38;5;8m##########[38;5;7m=     [38;5;11m****[38;5;3m%%%%%%%[38;5;11m****           [38;5;7m==[38;5;8m#  ###    [38;5;7m Version: [38;5;3m4.3.8
+     [38;5;7m=[38;5;8m########[38;5;7m=      [38;5;11m***[38;5;3m%%%%@@@@@%%%%[38;5;11m***        [38;5;8m-[38;5;7m==[38;5;8m######    [38;5;7m By: [38;5;3mVolmit Software (Arcane Arts)
+    [38;5;7m=[38;5;8m#######[38;5;7m=[38;5;8m-      [38;5;11m**[38;5;3m%%%@@@@@@@@@@@%%%[38;5;11m**       [38;5;8m-[38;5;7m==[38;5;8m######    [38;5;7m Web: [38;5;3mVolmitSoftware.com
+    [38;5;8m#######[38;5;7m=[38;5;8m-       [38;5;11m**[38;5;3m%%@@@@@[38;5;15m( )[38;5;3m@@@@@%%[38;5;11m**       [38;5;8m-[38;5;7m=[38;5;8m#######    [38;5;7m Server: [38;5;3m26.3-2662-f819952
+    [38;5;8m######[38;5;7m==[38;5;8m-       [38;5;11m**[38;5;3m%%%@@@@@@@@@@@%%%[38;5;11m**      [38;5;8m-[38;5;7m=[38;5;8m#######[38;5;7m=     Java: [38;5;3m25[38;5;7m | Date: [38;5;3m2026-12-24
+    [38;5;8m######[38;5;7m==[38;5;8m-        [38;5;11m***[38;5;3m%%%%@@@@@%%%%[38;5;11m***      [38;5;7m=[38;5;8m########[38;5;7m=      Commit: [38;5;3m1bc7843a5251ba4ac85817969b0e1855efb3ed75[38;5;7m/[38;5;3mdevelopment
+    [38;5;8m###  #[38;5;7m==           [38;5;11m****[38;5;3m%%%%%%%[38;5;11m****     [38;5;7m=[38;5;8m##########[38;5;7m=  
+    [38;5;8m####  [38;5;7m=[38;5;8m-                 [38;5;11m***         [38;5;7m=[38;5;8m########[38;5;7m==[38;5;8m-    
+    ####   -                          ----[38;5;7m=[38;5;8m--            
+[0m
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0m1 Issues found
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mLow Memory
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0m- Iris is running with a 2GB or smaller JVM maximum heap.
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0m- A 3GB+ JVM maximum heap is recommended for Iris.
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0m- JVM maximum heap: 2048 MB
+[12:00:54 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [38;5;15mRuntime Injection[0m
+[12:00:54 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [38;5;15m- Deferred to the first world load. Set general.eagerRuntimeInjection to verify it during startup.[0m
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mIris is running in Warning Mode
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mSome startup checks need attention. Review the messages above for tuning suggestions.
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mIris will continue startup normally.
+[12:00:54 WARN]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mDefault pack 'overworld' is not installed. Install a built-in pack with /iris download pack=overworld or provide /iris download link=<zip-url>.
+[12:00:54 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mEnabled in 669ms (bootstrap=275ms services=60ms serverConfig=48ms datapacks=20ms safeguard=5ms splash=26ms tempSweep=21ms serviceEnable=75ms packValidation=127ms startupTasks=5ms)
+[12:00:54 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [0mSlowest services: JigsawStudioService=21ms IrisEngineSVC=6ms CommandSVC=3ms
+[12:00:54 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[12:00:54 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[12:00:54 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[12:00:54 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[12:00:54 INFO]: Preparing level "world"
+[12:00:55 INFO]: [38;5;8m[[38;5;3mIris[38;5;8m][38;5;7m: [38;5;15mIris languages match VolmitSoftware/Iris@master (703de02).[0m
+[12:00:55 INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[12:00:57 INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[12:00:57 INFO]: Selecting spawn point for level 'minecraft:the_end'...
+[12:00:57 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[12:00:57 INFO]: Preparing spawn area: 100%
+[12:00:57 INFO]: Prepared spawn area in 2811 ms
+[12:00:57 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[12:00:57 INFO]: Preparing spawn area: 100%
+[12:00:57 INFO]: Prepared spawn area in 686 ms
+[12:00:57 INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[12:00:57 INFO]: Preparing spawn area: 100%
+[12:00:57 INFO]: Prepared spawn area in 171 ms
+[12:00:57 INFO]: Done preparing level "world" (3.258s)
+[12:00:58 INFO]: [spark] Starting background profiler...
+[12:00:59 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[12:00:59 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[12:00:59 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[12:00:59 INFO]: Running delayed init tasks
+[12:00:59 INFO]: Done (21.638s)! For help, type "help"
+[12:00:59 INFO]: *************************************************************************************
+[12:00:59 INFO]: This is the first time you're starting this server.
+[12:00:59 INFO]: It's recommended you read our 'Getting Started' documentation for guidance.
+[12:00:59 INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps
+[12:00:59 INFO]: *************************************************************************************
+[12:01:11 INFO]: System chat: Stopping the server
+[12:01:11 INFO]: Stopping server
+[12:01:11 INFO]: [Iris] Disabling Iris v4.3.8
+[12:01:11 INFO]: Saving players
+[12:01:11 INFO]: Saving worlds
+[12:01:11 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[12:01:11 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[12:01:11 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[12:01:11 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[12:01:11 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.01s
+[12:01:11 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[12:01:11 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[12:01:11 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[12:01:11 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[12:01:11 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[12:01:11 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[12:01:11 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.01s
+[12:01:11 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[12:01:11 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[12:01:11 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[12:01:11 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[12:01:11 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[12:01:11 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[12:01:11 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.01s
+[12:01:11 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[12:01:11 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[12:01:11 INFO]: Waiting for all RegionFile I/O tasks to complete...
+[12:01:11 INFO]: All RegionFile I/O tasks to complete
+[12:01:11 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[12:01:11 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+SERVER_EXIT=0

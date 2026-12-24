@@ -1,0 +1,17 @@
+Artifact verification
+
+File: artifacts/Iris-v4.3.8-hotfix-CraftBukkit-26.1.2-26.3.jar
+Size: 5742547 bytes
+SHA-256: b8f42214032be56f74e9e6ade2a3a250647e82cbe9ede7e750967c2ce69c3731
+
+Source build output: build/libs/Iris v4.3.8 [CraftBukkit] 26.1.2-26.3.jar
+Gradle tasks passed: :jar, :verifyDistributionPackaging, :verifyBukkitArtifact, :packedJar, :verifyPluginJars
+
+Archive entries checked:
+- plugin.yml: name=Iris, version=4.3.8, main=art.arcane.iris.Iris, load=STARTUP
+- paper-plugin.yml
+- agent.jar
+- slimjar.dat
+- META-INF/volmit/volmlib.properties: source=local, commit=c870eef53d15c032edfe15e8506c2f8bf7e9a8e8, dirty=false
+
+Smoke test: Purpur 26.3 build 2662 loaded Iris 4.3.8 and stopped cleanly (exit 0).

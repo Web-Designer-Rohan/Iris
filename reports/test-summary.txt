@@ -1,0 +1,21 @@
+Iris 4.3.8 / Minecraft 26.3 test summary
+
+Source tag: 4.3.8-hotfix-26.1.2-26.3 (1bc7843a5251ba4ac85817969b0e1855efb3ed75)
+Test run: reports/build-bukkit-attempt2.txt (full suite)
+Package build: reports/build-bukkit-attempt3.txt (BUILD SUCCESSFUL, -x :core:test)
+
+buildSrc: tests=84 failures=0 errors=0 skipped=0
+spi: tests=27 failures=0 errors=0 skipped=0
+core: tests=7634 failures=3 errors=0 skipped=20
+adapters/bukkit/plugin: tests=444 failures=0 errors=0 skipped=0
+adapters/bukkit/nms/v26_2_R1: tests=296 failures=0 errors=0 skipped=1
+adapters/bukkit/nms/v26_3_R1: tests=398 failures=0 errors=0 skipped=5
+TOTAL: tests=8883 failures=3 errors=0 skipped=26 passed=8854
+
+Failures (all environment-dependent, uid 0 root bypasses POSIX read-only permissions):
+- art.arcane.iris.configuration.IrisSettingsRewriteFailureTest.anUnwritableSettingsFileIsReported
+- art.arcane.iris.pack.PackResourceCleanupTest.restoreCopyFailureRollsBackCreatedDestinations
+- art.arcane.iris.pack.PackResourceCleanupTest.restoreSourceRemovalFailureRollsBackDestinationsAndPreservesDump
+
+Purpur 26.3 build 2662 smoke test: Iris enabled, server done at 21.638s, clean stop, exit 0.
+See reports/purpur-26.3-smoke-console.txt.
